@@ -1,0 +1,588 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(59, 42, 32);
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: auto;
+}
+.section-title{
+    text-align: center;
+    font-size: 32px;
+    text-transform: capitalize;
+    margin-top: 80px;
+}
+.section-line{
+    width: 55px;
+    height: 4px;
+    margin: auto;
+    margin-top: 12px;
+    margin-bottom: 50px;
+    background-color: rgb(200, 117, 51);
+}
+.header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background-color: rgb(59, 42, 32);
+    z-index: 10;
+}
+.header-box{ 
+    overflow: visible;
+ }
+ .header-box ul{ 
+    list-style: none; 
+}
+.header-box a{
+     text-decoration: none;
+     }
+.header-logo{
+    float: left;
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    border-radius: 50%;
+    background-color: rgb(200, 117, 51);
+}
+.nav-links{
+     float: right; 
+    }
+.nav-links li{
+    display: inline-block;
+    position: relative;
+}
+.nav-links li a{
+    display: block;
+    line-height: 70px;
+    padding: 0 14px;
+    color: #fff;
+    font-size: 14px;
+}
+.nav-links li a:hover{ 
+    color: rgb(230, 160, 90); 
+}
+.nav-sub{
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 190px;
+    background-color: rgb(59, 42, 32);
+}
+.nav-links .nav-sub li{ 
+    display: block; 
+}
+.nav-links .nav-sub li a{
+    line-height: 44px;
+    border-top: 1px solid rgb(90, 66, 52);
+}
+.nav-blog:hover .nav-sub{ display: block; }
+
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(111, 78, 55);
+    background-image: url(../images/hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+.main-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(40, 24, 14, 0.65);
+}
+.main-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65%;
+    text-align: center;
+    color: #fff;
+}
+.main-title{
+    font-size: 58px;
+    margin-bottom: 10px;
+}
+.main-p{
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 1px;
+    margin: 18px 0px 28px;
+}
+.main-btn{
+    padding: 16px 30px;
+    border: 0;
+    font-size: 16px;
+    border-radius: 4px;
+    margin: 0px 8px;
+}
+.main-btn2{ 
+    background-color: rgb(200, 117, 51); color: #fff; 
+}
+.main-btn:hover{
+    opacity: 0.8;
+    cursor: pointer;
+}
+.srv-card{
+    float: left;
+    width: 30%;
+    margin-bottom: 40px;
+    padding: 34px 22px;
+    text-align: center;
+    background-color: rgb(246, 238, 229);
+    position: relative;
+}
+.srv-card2{ margin: 0px 5% 40px; }
+.srv-icon{
+    font-size: 36px;
+    color: rgb(200, 117, 51);
+}
+.srv-title{ 
+    margin: 16px 0px 10px;
+ }
+.srv-p{ 
+    line-height: 24px; font-size: 14px; 
+}
+.srv-link{
+    display: inline-block;
+    margin-top: 16px;
+    color: rgb(200, 117, 51);
+    font-size: 14px;
+}
+
+.srv-card::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: rgb(200, 117, 51);
+    opacity: 0.35;
+}
+.srv-card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.srv-BTN{
+    WIDTH: 90PX;
+    HEIGHT: 30PX;
+    BORDER: 2PX SOLID RGB(200, 117, 51);
+    BACKGROUND-COLOR: TRANSPARENT;
+    COLOR: RGB(200, 117, 51);
+    BORDER-RADIUS: 4PX;
+    MARGIN-TOP: 16PX;
+}
+.srv-BTN:hover{
+     cursor: pointer; 
+    }
+.works-div{
+     background-color: rgb(246, 238, 229); padding-bottom: 40px; 
+    }
+.work-item{
+    float: left;
+    width: 30%;
+    height: 240px;
+    margin-bottom: 40px;
+    position: relative;
+    background-color: rgb(111, 78, 55);
+}
+.work-item2{
+     margin: 0px 5% 40px; 
+    }
+.work-img{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.work-title{
+    position: absolute;
+    left: 20px;
+    bottom: 18px;
+    color: #fff;
+    z-index: 2;
+}
+.work-item::before{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.work-item:hover::before{
+    height: 100%;
+    transition: 0.6s;
+}
+.work-icons{
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    opacity: 0;
+}
+.work-icons a{
+    display: block;
+    height: 40px;
+    width: 40px;
+    margin-bottom: 6px;
+    background-color: rgb(200, 117, 51);
+    color: #fff;
+    text-align: center;
+}
+.work-icons a i{
+     line-height: 40px; 
+    }
+.work-item:hover .work-icons{
+    opacity: 1;
+    transition: 0.8s;
+}
+.stats-div{
+    background-color: rgb(59, 42, 32);
+    color: #fff;
+    padding: 60px 0px;
+}
+.stats-item{
+    float: left;
+    width: 25%;
+    text-align: center;
+}
+.stats-icon{
+     font-size: 30px; color: rgb(230, 160, 90); 
+}
+.stats-num{
+     font-size: 40px; margin: 12px 0px 4px; 
+}
+.stats-p{
+     text-transform: capitalize; letter-spacing: 1px; 
+}
+.price-card{
+    float: left;
+    width: 30%;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: rgb(246, 238, 229);
+    border: 1px solid rgb(225, 208, 190);
+    border-radius: 8px;
+}
+.price-card2{
+    margin: 0px 5%;
+    background-color: rgb(59, 42, 32);
+    color: #fff;
+}
+.price-name{ 
+    text-transform: uppercase; letter-spacing: 2px; font-size: 16px;
+ }
+.price-num{
+    font-size: 56px;
+    margin: 14px 0px 2px;
+    color: rgb(200, 117, 51);
+}
+.price-month{
+     font-size: 12px; margin-bottom: 20px; 
+}
+.price-p{ 
+    line-height: 36px; font-size: 14px; border-top: 1px solid rgb(200, 117, 51); 
+}
+.price-btn{
+    margin-top: 24px;
+    padding: 12px 26px;
+    border: 2px solid rgb(200, 117, 51);
+    background-color: transparent;
+    color: rgb(200, 117, 51);
+    border-radius: 4px;
+}
+.price-btn:hover{
+    background-color: rgb(200, 117, 51);
+    color: #fff;
+    cursor: pointer;
+}
+.team-div{ 
+    padding-bottom: 80px; 
+}
+.team-card{
+    float: left;
+    width: 30%;
+    position: relative;
+    text-align: center;
+    padding: 14px 18px;
+    background-color: rgb(246, 238, 229);
+}
+.team-card2{
+     margin: 0px 5%; 
+}
+.team-img{
+    display: block;
+    width: 100%;
+    height: 260px;
+    background-color: rgb(111, 78, 55);
+}
+.team-name{ 
+    margin: 16px 0px 4px; 
+}
+.team-p{
+     font-size: 14px; margin-bottom: 10px; 
+}
+.team-icons{
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    opacity: 0;
+}
+.team-icons a{
+    display: block;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(200, 117, 51);
+    color: #fff;
+}
+.team-icons a i{
+     line-height: 40px; 
+}
+.team-card:hover .team-icons{
+    opacity: 1;
+    transition: 0.8s;
+}
+.footer-div{
+    background-color: rgb(59, 42, 32);
+    color: #fff;
+    padding: 70px 0px 30px;
+    text-align: center;
+}
+.footer-title{ 
+    font-size: 30px; margin-bottom: 30px; }
+.footer-form{ 
+    width: 50%; margin: auto; margin-bottom: 40px;
+}
+.footer-input{
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 14px;
+    border: 0;
+    border-radius: 4px;
+    font-size: 15px;
+}
+.footer-input:focus{
+     outline: 3px solid rgb(200, 117, 51); 
+}
+::selection{
+    background-color: rgb(200, 117, 51);
+    color: #fff;
+}
+.main-p::selection{
+    background-color: rgb(255, 228, 196);
+    color: rgb(59, 42, 32);
+}
+.header, .main-btn, .srv-BTN, .price-btn{
+    user-select: none;
+}
+.nav-links li a, .main-btn, .srv-BTN, .price-btn,
+.work-icons a, .team-icons a, .header-logo{
+    cursor: pointer;
+}
+.nav-links li a{
+    transition: 0.4s;
+}
+.nav-links > li > a{
+    position: relative;
+}
+.nav-links > li > a::after{
+    content: "";
+    position: absolute;
+    left: 14px;               
+    bottom: 22px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(230, 160, 90);
+    transition: width 0.4s ease;
+}
+.nav-links > li > a:hover::after{
+    width: calc(100% - 28px); 
+}
+.nav-links .nav-sub li a:hover{
+    background-color: rgb(90, 66, 52);
+    text-decoration: none;
+}
+.header-logo{
+    outline: 2px solid transparent;
+    outline-offset: 0px;
+    transition: 0.4s;
+}
+.header-logo:hover{
+    outline: 2px solid rgb(230, 160, 90);
+    outline-offset: 4px;
+}
+.main-btn, .srv-BTN, .price-btn{
+    transition: 0.4s;
+}
+.main-btn:active, .srv-BTN:active, .price-btn:active{
+    opacity: 0.5;
+}
+.main-btn1:hover{
+    background-color: rgb(255, 228, 196);
+    opacity: 1;
+}
+.srv-BTN:hover{
+    background-color: rgb(200, 117, 51);
+    color: #fff;
+}
+.srv-BTN, .price-btn{
+    position: relative;
+    z-index: 2;
+}
+.srv-icon, .stats-icon{
+    transition: 0.6s;
+}
+.srv-card:hover .srv-icon{
+    color: rgb(59, 42, 32);
+}
+.stats-item:hover .stats-icon{
+    color: #fff;
+}
+.price-name{
+    transition: 0.6s;
+}
+.price-card:hover .price-name{
+    letter-spacing: 4px;
+}                                */
+.work-title{
+    visibility: hidden;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.work-item:hover .work-title{
+    visibility: visible;
+}
+.price-card{
+    position: relative;
+    overflow: hidden;
+}
+.price-card::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+    background-color: rgb(200, 117, 51);
+    opacity: 0.25;
+}
+.price-card:hover::after{
+    width: 100%;
+    transition: 0.8s;
+}
+.stats-item{
+    position: relative;
+}
+.stats-item::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: rgb(230, 160, 90);
+    opacity: 1;
+}
+.stats-item:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: 1s;
+}
+.team-card::before{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: rgba(200, 117, 51, 0.4);
+}
+.team-card::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    background-color: rgba(59, 42, 32, 0.3);
+}
+.team-card:hover::before,
+.team-card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.team-icons{
+    z-index: 2;
+}
+[type="text"]{
+    background-color: rgb(246, 238, 229);
+}
+[type="password"]{
+    background-color: rgb(255, 228, 196);
+}
+.footer-input{
+    transition: 0.4s;
+}
+.footer-input:focus{
+    background-color: #fff;
+    outline-offset: 4px;
+}
+.footer-line{
+    width: 100%;
+    height: 1px;
+    background-color: rgb(90, 66, 52);
+    margin-bottom: 24px;
+}
+.footer-copy{
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: rgb(230, 160, 90);
+}
+
+/* search box in header */
+.search-box{
+    float: left;
+    position: relative;
+    margin: 18px 0px 0px 24px;
+}
+.search-input{
+    width: 230px;
+    height: 34px;
+    padding: 0px 40px 0px 16px;
+    border: 0;
+    border-radius: 20px;
+    font-size: 14px;
+    background-color: rgb(246, 238, 229);
+    color: rgb(59, 42, 32);
+}
+.search-input:focus{
+    outline: 2px solid rgb(200, 117, 51);
+}
+.search-icon{
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    color: rgb(200, 117, 51);
+    cursor: pointer;
+}
